@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 한국 의료기기 시장 동향 및 구매전략</title>
+
+<style>
+  @page {
+    size: 16in 9in;
+    margin: 0;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: #dce3e9;
+    color: #172b3d;
+    font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic",
+                 "Apple SD Gothic Neo", sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    word-break: keep-all;
+  }
+
+  .slide {
+    position: relative;
+    width: 16in;
+    height: 9in;
+    margin: 20px auto;
+    padding: 0.46in 0.65in 0.55in;
+    overflow: hidden;
+    background: #ffffff;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .slide:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .cover,
+  .closing {
+    background: #10243a;
+    color: #ffffff;
+  }
+
+  .eyebrow {
+    margin-bottom: 8px;
+    color: #2a9d8f;
+    font-size: 13pt;
+    font-weight: 800;
+    letter-spacing: 1px;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 38pt;
+    line-height: 1.25;
+    letter-spacing: -1px;
+  }
+
+  h2 {
+    margin: 0 0 8px;
+    color: #10243a;
+    font-size: 25pt;
+    line-height: 1.25;
+    letter-spacing: -0.6px;
+  }
+
+  h3 {
+    margin: 0 0 9px;
+    color: #173c56;
+    font-size: 16pt;
+    line-height: 1.3;
+  }
+
+  p {
+    margin: 0 0 10px;
+    font-size: 13pt;
+    line-height: 1.45;
+  }
+
+  .subtitle {
+    margin: 0 0 20px;
+    color: #5b7180;
+    font-size: 14pt;
+    line-height: 1.4;
+  }
+
+  .accent {
+    color: #2a9d8f;
+  }
+
+  .muted {
+    color: #617784;
+  }
+
+  .small {
+    font-size: 11pt;
+    line-height: 1.4;
+  }
+
+  .tiny {
+    font-size: 9.5pt;
+    line-height: 1.35;
+  }
+
+  .line {
+    width: 70px;
+    height: 5px;
+    margin: 22px 0;
+    background: #2a9d8f;
+  }
+
+  .footer {
+    position: absolute;
+    right: 0.65in;
+    bottom: 0.2in;
+    left: 0.65in;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 7px;
+    border-top: 1px solid #dbe4e9;
+    color: #718492;
+    font-size: 9pt;
+  }
+
+  .cover .footer,
+  .closing .footer {
+    color: #bac9d3;
+    border-color: #526579;
+  }
+
+  .cover-content {
+    position: absolute;
+    top: 1.42in;
+    left: 0.9in;
+    width: 11in;
+  }
+
+  .cover-subtitle {
+    margin-top: 24px;
+    color: #d7e4eb;
+    font-size: 19pt;
+    line-height: 1.5;
+  }
+
+  .cover-meta {
+    margin-top: 60px;
+    color: #c6d5df;
+    font-size: 13pt;
+    line-height: 1.7;
+  }
+
+  .cover-decoration {
+    position: absolute;
+    top: -1.5in;
+    right: -1.2in;
+    width: 6in;
+    height: 11in;
+    border: 1.1in solid rgba(42, 157, 143, 0.18);
+    border-radius: 50%;
+    transform: rotate(20deg);
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    display: grid;
+    gap: 15px;
+  }
+
+  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+  .card {
+    padding: 18px;
+    background: #f4f7f9;
+    border-top: 4px solid #2a9d8f;
+  }
+
+  .card p {
+    margin: 0;
+    font-size: 13pt;
+  }
+
+  .card-number {
+    margin-bottom: 10px;
+    color: #2a9d8f;
+    font-size: 21pt;
+    font-weight: 800;
+  }
+
+  .banner {
+    margin-top: 18px;
+    padding: 14px 18px;
+    background: #e8f5f2;
+    color: #174e4a;
+    font-size: 13.5pt;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .warning {
+    margin-top: 15px;
+    padding: 12px 16px;
+    background: #fff5e4;
+    border-left: 5px solid #e9a23b;
+    color: #6b4a17;
+    font-size: 12pt;
+    line-height: 1.4;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 12pt;
+    line-height: 1.3;
+  }
+
+  th {
+    padding: 9px 11px;
+    background: #173b55;
+    color: #ffffff;
+    text-align: left;
+    font-weight: 700;
+  }
+
+  td {
+    padding: 8px 11px;
+    border-bottom: 1px solid #dce5ea;
+    vertical-align: top;
+  }
+
+  tbody tr:nth-child(even) td {
+    background: #f6f8fa;
+  }
+
+  td strong {
+    color: #173c56;
+  }
+
+  .compact th,
+  .compact td {
+    padding: 7px 9px;
+    font-size: 11.3pt;
+  }
+
+  .section-label {
+    margin: 18px 0 9px;
+    color: #173c56;
+    font-size: 14pt;
+    font-weight: 800;
+  }
+
+  .steps {
+    display: flex;
+    gap: 7px;
+    align-items: stretch;
+    margin: 12px 0 16px;
+  }
+
+  .step {
+    flex: 1;
+    padding: 12px 7px;
+    background: #eaf3f5;
+    color: #173c56;
+    text-align: center;
+    font-size: 11.5pt;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .arrow {
+    align-self: center;
+    color: #2a9d8f;
+    font-size: 18pt;
+    font-weight: 800;
+  }
+
+  .formula {
+    margin: 13px 0;
+    padding: 13px;
+    background: #f4f7f9;
+    color: #173c56;
+    text-align: center;
+    font-size: 13pt;
+    font-weight: 700;
+  }
+
+  .metric {
+    padding: 13px 16px;
+    background: #f4f7f9;
+    border-left: 5px solid #2a9d8f;
+  }
+
+  .metric + .metric {
+    margin-top: 9px;
+  }
+
+  .metric-label {
+    color: #526b7a;
+    font-size: 11pt;
+  }
+
+  .metric-value {
+    margin: 4px 0;
+    color: #10243a;
+    font-size: 23pt;
+    font-weight: 800;
+  }
+
+  .metric-detail {
+    color: #607583;
+    font-size: 10.5pt;
+    line-height: 1.35;
+  }
+
+  .closing h2,
+  .closing h3 {
+    color: #ffffff;
+  }
+
+  .closing .card {
+    background: #1b3a51;
+    color: #ffffff;
+  }
+
+  .closing .card p {
+    color: #dbe7ed;
+  }
+
+  .closing a {
+    color: #c6eee8;
+    text-decoration: none;
+  }
+
+  @media print {
+    body {
+      background: #ffffff;
+    }
+
+    .slide {
+      margin: 0;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- 슬라이드 1 -->
+<section class="slide cover">
+  <div class="cover-decoration"></div>
+
+  <div class="cover-content">
+    <div class="eyebrow">MARKET &amp; BUYING STRATEGY</div>
+
+    <h1>
+      2026 한국 의료기기<br>
+      시장 동향 및 <span class="accent">구매전략</span>
+    </h1>
+
+    <div class="line"></div>
+
+    <div class="cover-subtitle">
+      제조사 경쟁구도 · 의료기관 구매 패턴 · 주요 기술 트렌드
+    </div>
+
+    <div class="cover-meta">
+      경영진 보고용<br>
+      대상: 의료기기 제조사 · 수입사 · 유통사<br>
+      작성 부서 및 작성일: 별도 기입
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>01</span>
+  </div>
+</section>
+
+<!-- 슬라이드 2 -->
+<section class="slide">
+  <div class="eyebrow">EXECUTIVE SUMMARY</div>
+  <h2>제품 성능과 함께 임상 근거·경제성·서비스가 중요합니다</h2>
+  <p class="subtitle">
+    품목과 고객을 세분화하고 검증된 데이터로 영업 우선순위를 설정합니다.
+  </p>
+
+  <div class="grid-4">
+    <div class="card">
+      <div class="card-number">01</div>
+      <h3>시장 세분화</h3>
+      <p>
+        전체 시장보다 <strong>품목군 × 의료기관 유형</strong>별
+        경쟁 범위를 먼저 정의합니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-number">02</div>
+      <h3>복합 구매 기준</h3>
+      <p>
+        가격 외에 임상 근거, 총소유비용, 교육 및 사후지원을
+        함께 평가합니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-number">03</div>
+      <h3>디지털 적용성</h3>
+      <p>
+        의료 AI와 연결형 장비는 시스템 연동, 보안 및 실제
+        사용성을 검토합니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-number">04</div>
+      <h3>점유율 검증</h3>
+      <p>
+        제조사별 국내 점유율은 현재 미확인 상태이며
+        별도 자료 확보가 필요합니다.
+      </p>
+    </div>
+  </div>
+
+  <div class="banner">
+    우선 실행 과제: 핵심 품목 선정 → 고객별 구매 분석
+    → 비용·서비스 기반 제안
+  </div>
+
+  <div class="warning">
+    본 자료는 실시간 통계나 2026년 연간 확정치를 조회하지 않은
+    분석 초안입니다. 시장 규모와 제조사별 실제 점유율은
+    별도 검증이 필요합니다.
+  </div>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>02</span>
+  </div>
+</section>
+
+<!-- 슬라이드 3 -->
+<section class="slide">
+  <div class="eyebrow">MARKET FRAMEWORK</div>
+  <h2>시장 규모는 품목·기간·거래 단위를 맞춘 뒤 비교합니다</h2>
+  <p class="subtitle">
+    동일한 제품 범위와 집계 기준을 적용해야 유효한 경쟁 분석이 가능합니다.
+  </p>
+
+  <div class="grid-3">
+    <div class="card">
+      <h3>① 품목</h3>
+      <p>
+        영상진단, 체외진단, 수술·중재, 치과, 미용,
+        의료 소프트웨어
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>② 고객</h3>
+      <p>
+        대형병원, 중소병원, 전문병원, 의원,
+        검진·검사기관
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>③ 지표</h3>
+      <p>
+        생산·수입·수출액, 구매금액, 신규 판매 대수,
+        설치 대수
+      </p>
+    </div>
+  </div>
+
+  <div class="section-label">2026년 실적 보고 시 구분</div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>2025년 연간 확정치</th>
+        <th>2026년 누적치</th>
+        <th>전년 동기 비교</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>동일한 공식 통계 기준을 적용한 비교 기준</td>
+        <td>확보 가능한 경우 집계 기간과 잠정 여부 명시</td>
+        <td>같은 기간과 품목 분류를 적용해 비교</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="warning">
+    생산액·수입액·수출액으로 추정한 공급시장 규모는
+    유통마진과 재고 변동 등이 반영되지 않아 병원의
+    최종 구매액과 같지 않습니다.
+  </div>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>03</span>
+  </div>
+</section>
+
+<!-- 슬라이드 4 -->
+<section class="slide">
+  <div class="eyebrow">COMPETITIVE LANDSCAPE</div>
+  <h2>경쟁사는 세부 품목과 적용 분야별로 비교합니다</h2>
+  <p class="subtitle">
+    아래 기업은 조사 대상 예시이며, 순위나 국내 점유율을 의미하지 않습니다.
+  </p>
+
+  <table class="compact">
+    <colgroup>
+      <col style="width:18%">
+      <col style="width:49%">
+      <col style="width:33%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th>품목군</th>
+        <th>주요 기업 예시</th>
+        <th>주요 비교 항목</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>CT·MRI</strong></td>
+        <td>GE HealthCare, Siemens Healthineers, Philips, Canon Medical</td>
+        <td>설치 기반, 영상 품질, 서비스</td>
+      </tr>
+      <tr>
+        <td><strong>초음파</strong></td>
+        <td>삼성메디슨, GE HealthCare, Philips</td>
+        <td>진료과 적합성, 제품군, 교육</td>
+      </tr>
+      <tr>
+        <td><strong>체외진단</strong></td>
+        <td>Roche, Abbott, 에스디바이오센서</td>
+        <td>검사 항목, 처리량, 시약 계약</td>
+      </tr>
+      <tr>
+        <td><strong>수술·정형외과</strong></td>
+        <td>Medtronic, Stryker, Zimmer Biomet</td>
+        <td>적용 술식, 임상 근거, 기구 공급</td>
+      </tr>
+      <tr>
+        <td><strong>수술 로봇</strong></td>
+        <td>Intuitive, 큐렉소, 미래컴퍼니</td>
+        <td>적용 분야, 교육, 수술별 비용</td>
+      </tr>
+      <tr>
+        <td><strong>치과 임플란트</strong></td>
+        <td>오스템임플란트, 덴티움, 메가젠임플란트</td>
+        <td>교육, 재료 공급, 디지털 연계</td>
+      </tr>
+      <tr>
+        <td><strong>미용·피부</strong></td>
+        <td>클래시스, 원텍, 제이시스메디칼</td>
+        <td>허가 사용 목적, 소모품, 서비스</td>
+      </tr>
+      <tr>
+        <td><strong>의료 AI</strong></td>
+        <td>루닛, 뷰노, 제이엘케이</td>
+        <td>사용 목적, 임상 근거, 시스템 연동</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="tiny muted" style="margin-top:10px;">
+    주: 국내 판매 여부와 세부 취급 제품은 별도 확인이 필요합니다.
+    수술 로봇과 의료 AI는 적용 분야별로 시장을 구분해야 합니다.
+  </p>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>04</span>
+  </div>
+</section>
+
+<!-- 슬라이드 5 -->
+<section class="slide">
+  <div class="eyebrow">MARKET SHARE</div>
+  <h2>점유율 산출에는 명확한 시장 정의와 검증된 분모가 필요합니다</h2>
+  <p class="subtitle">
+    현재 보고서에서 제조사별 국내 실제 점유율은 확인되지 않았습니다.
+  </p>
+
+  <table>
+    <colgroup>
+      <col style="width:33%">
+      <col style="width:17%">
+      <col style="width:50%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th>요청 지표</th>
+        <th>상태</th>
+        <th>필요한 자료</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>전체 제조사별 점유율</strong></td>
+        <td>미확인</td>
+        <td>동일 거래 단계의 국내 회사별 매출</td>
+      </tr>
+      <tr>
+        <td><strong>품목별 구매금액 점유율</strong></td>
+        <td>미확인</td>
+        <td>의료기관의 품목별 구매금액</td>
+      </tr>
+      <tr>
+        <td><strong>설치 대수 점유율</strong></td>
+        <td>미확인</td>
+        <td>기관별 제조사별 가동 장비 대수</td>
+      </tr>
+      <tr>
+        <td><strong>신규 판매 대수 점유율</strong></td>
+        <td>미확인</td>
+        <td>동일 기간 제조사별 판매·설치 대수</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="section-label">점유율 산출 절차</div>
+
+  <div class="steps">
+    <div class="step">시장 범위<br>확정</div>
+    <div class="arrow">›</div>
+    <div class="step">금액·대수<br>지표 선택</div>
+    <div class="arrow">›</div>
+    <div class="step">제조사 귀속<br>기준 설정</div>
+    <div class="arrow">›</div>
+    <div class="step">거래 자료<br>중복 제거</div>
+    <div class="arrow">›</div>
+    <div class="step">표본<br>대표성 표시</div>
+  </div>
+
+  <div class="formula">
+    구매금액 점유율 =
+    해당 제조사 제품 구매금액 ÷ 대상 시장 전체 구매금액 × 100
+  </div>
+
+  <p class="tiny muted">
+    공공조달이나 일부 병원 자료만 확보했다면 해당 범위의
+    점유율로 표시하고 전국 점유율로 확대 해석하지 않습니다.
+  </p>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>05</span>
+  </div>
+</section>
+
+<!-- 슬라이드 6 -->
+<section class="slide">
+  <div class="eyebrow">CUSTOMER BUYING PATTERNS</div>
+  <h2>고객 유형에 따라 의사결정 구조와 제안 자료를 달리합니다</h2>
+  <p class="subtitle">
+    의료기관별 임상 요구와 운영·재무 조건을 함께 파악합니다.
+  </p>
+
+  <table>
+    <colgroup>
+      <col style="width:22%">
+      <col style="width:36%">
+      <col style="width:42%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th>고객 유형</th>
+        <th>주요 구매 기준</th>
+        <th>제조사·유통사 대응</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>상급종합·대형병원</strong></td>
+        <td>임상 근거, 기술 규격, 전산 연동, 유지보수</td>
+        <td>진료과·의공·전산·구매 부서별 검토 자료 제공</td>
+      </tr>
+      <tr>
+        <td><strong>중소병원</strong></td>
+        <td>환자 수요, 가동률, 예산 부담, 지역 A/S</td>
+        <td>사용량별 손익과 금융·서비스 조건 제시</td>
+      </tr>
+      <tr>
+        <td><strong>전문병원</strong></td>
+        <td>전문 분야 적합성, 의료진 숙련도, 기구 공급</td>
+        <td>분야별 임상 근거, 교육 및 공급 계획 제시</td>
+      </tr>
+      <tr>
+        <td><strong>의원·치과·피부과</strong></td>
+        <td>활용률, 초기 투자비, 설치 공간, 교육·A/S</td>
+        <td>현실적인 투자회수와 운영 시나리오 제시</td>
+      </tr>
+      <tr>
+        <td><strong>검진·검사기관</strong></td>
+        <td>정확도, 처리량, 검사당 비용, 공급 안정성</td>
+        <td>검사량별 비용과 품질관리 계획 제시</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="warning">
+    실제 의사결정 권한과 절차는 의료기관별 내부 규정
+    및 제품 유형에 따라 다릅니다.
+  </div>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>06</span>
+  </div>
+</section>
+
+<!-- 슬라이드 7 -->
+<section class="slide">
+  <div class="eyebrow">PROCUREMENT PROCESS</div>
+  <h2>장비 영업은 필요 제기부터 설치 후 운영까지 연결됩니다</h2>
+  <p class="subtitle">
+    제품 비교뿐 아니라 계약 조건과 도입 후 지원을 조기에 협의합니다.
+  </p>
+
+  <div class="section-label">일반적인 고가 장비 구매 흐름</div>
+
+  <div class="steps">
+    <div class="step">필요<br>제기</div>
+    <div class="arrow">›</div>
+    <div class="step">제품 비교<br>· 시연</div>
+    <div class="arrow">›</div>
+    <div class="step">예산·기술<br>검토</div>
+    <div class="arrow">›</div>
+    <div class="step">계약</div>
+    <div class="arrow">›</div>
+    <div class="step">설치<br>· 교육</div>
+    <div class="arrow">›</div>
+    <div class="step">운영<br>평가</div>
+  </div>
+
+  <table>
+    <colgroup>
+      <col style="width:26%">
+      <col style="width:74%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th>구매 대상</th>
+        <th>계약 전 주요 확인 사항</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>고가 장비</strong></td>
+        <td>설치비, 보증, 유지보수 범위, 장비 소유권, 해지 조건</td>
+      </tr>
+      <tr>
+        <td><strong>소모품·시약</strong></td>
+        <td>최소 구매량, 유효기간, 호환성, 공급 중단 대응</td>
+      </tr>
+      <tr>
+        <td><strong>의료 AI·소프트웨어</strong></td>
+        <td>허가 범위, 연동비, 사용자 수, 업데이트·보안 책임</td>
+      </tr>
+      <tr>
+        <td><strong>공공조달</strong></td>
+        <td>해당 기관의 규격, 참가 자격, 평가 기준 및 계약 범위</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="banner">
+    장비와 소모품을 결합한 제안은 계약 전체 비용으로 비교합니다.
+    AI·네트워크 장비는 전산 연동과 정보보호 검토가 추가될 수 있습니다.
+  </div>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>07</span>
+  </div>
+</section>
+
+<!-- 슬라이드 8 -->
+<section class="slide">
+  <div class="eyebrow">TRENDS TO WATCH</div>
+  <h2>기술 도입의 핵심은 실제 진료·운영에 적용 가능한 가치입니다</h2>
+  <p class="subtitle">
+    다음 항목은 2026년 사업계획에서 우선 점검할 관찰 분야입니다.
+  </p>
+
+  <table>
+    <colgroup>
+      <col style="width:23%">
+      <col style="width:38%">
+      <col style="width:39%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th>관찰 분야</th>
+        <th>의료기관 검토 항목</th>
+        <th>실무 대응</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>의료 AI</strong></td>
+        <td>사용 목적, 임상 근거, PACS·EMR 연동</td>
+        <td>성능 자료와 사용 흐름·보안 문서 준비</td>
+      </tr>
+      <tr>
+        <td><strong>수술 로봇</strong></td>
+        <td>적용 술식, 교육, 수술 건수, 소모품비</td>
+        <td>분야별 임상·경제성 자료 제시</td>
+      </tr>
+      <tr>
+        <td><strong>웨어러블·현장진단</strong></td>
+        <td>정확도, 데이터 관리, 알림·검사 운영</td>
+        <td>환자 선정 및 품질관리 계획 제시</td>
+      </tr>
+      <tr>
+        <td><strong>검사 자동화</strong></td>
+        <td>처리량, 검사당 비용, 장비 가동률</td>
+        <td>검사량 구간별 비용·공급 계획 제시</td>
+      </tr>
+      <tr>
+        <td><strong>디지털 치과·미용</strong></td>
+        <td>장비·재료 연계, 교육, 유지관리</td>
+        <td>반복 비용을 포함한 장기 제안</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="warning">
+    위 순서는 보급률이나 성장률이 검증된 순위가 아닙니다.
+    제품별 실제 도입 현황과 인허가 상태는 별도 확인해야 합니다.
+  </div>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>08</span>
+  </div>
+</section>
+
+<!-- 슬라이드 9 -->
+<section class="slide">
+  <div class="eyebrow">REGULATION &amp; SECURITY</div>
+  <h2>제품 허가, 기술평가, 보험 적용은 각각 확인해야 합니다</h2>
+  <p class="subtitle">
+    제품과 사용 목적에 따라 검토 단계 및 적용 요건이 달라질 수 있습니다.
+  </p>
+
+  <div class="grid-4">
+    <div class="card">
+      <div class="card-number">01</div>
+      <h3>제품 허가</h3>
+      <p>제품의 허가 상태와 허가된 사용 목적은 무엇인가?</p>
+    </div>
+
+    <div class="card">
+      <div class="card-number">02</div>
+      <h3>기술평가</h3>
+      <p>해당 제품과 사용 목적에 신의료기술평가 검토가 필요한가?</p>
+    </div>
+
+    <div class="card">
+      <div class="card-number">03</div>
+      <h3>보험 적용</h3>
+      <p>적용 가능한 수가·급여 기준과 청구 조건은 무엇인가?</p>
+    </div>
+
+    <div class="card">
+      <div class="card-number">04</div>
+      <h3>보안·연동</h3>
+      <p>접근권한, 시스템 연동, 업데이트와 장애 대응은 어떻게 관리하는가?</p>
+    </div>
+  </div>
+
+  <div class="warning" style="margin-top:24px; font-size:14pt;">
+    <strong>
+      식약처 허가가 신의료기술평가 통과 또는 건강보험 급여를
+      자동으로 의미하지는 않습니다.
+    </strong>
+  </div>
+
+  <p class="small muted" style="margin-top:18px;">
+    생성형 AI 기능도 실제 사용 목적과 제공 기능에 따라
+    의료기기 해당 여부와 적용 규정을 확인해야 합니다.
+    해외 판매 제품은 해당 국가의 요건을 별도로 검토합니다.
+  </p>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>09</span>
+  </div>
+</section>
+
+<!-- 슬라이드 10 -->
+<section class="slide">
+  <div class="eyebrow">ECONOMIC EVALUATION</div>
+  <h2>장비 가격과 함께 전체 비용 및 예상 활용량을 검토합니다</h2>
+  <p class="subtitle">
+    총소유비용과 단순 투자회수기간 계산을 위한 가상 시나리오입니다.
+  </p>
+
+  <div class="grid-2">
+    <div>
+      <div class="section-label" style="margin-top:0;">가정</div>
+
+      <table class="compact">
+        <thead>
+          <tr>
+            <th>항목</th>
+            <th>가정</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>초기 장비 도입비</td><td>3억 원</td></tr>
+          <tr><td>연간 추가 검사 건수</td><td>1,200건</td></tr>
+          <tr><td>검사 1건당 추가 수입</td><td>30만 원</td></tr>
+          <tr><td>검사 1건당 변동비</td><td>20만 원</td></tr>
+          <tr><td>연간 유지보수비</td><td>3,000만 원</td></tr>
+          <tr><td>분석 기간</td><td>5년</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <div class="section-label" style="margin-top:0;">계산 결과</div>
+
+      <div class="metric">
+        <div class="metric-label">5년 총비용</div>
+        <div class="metric-value">16.5억 원</div>
+        <div class="metric-detail">
+          장비 3억 + 유지보수 1.5억 + 검사 변동비 12억
+        </div>
+      </div>
+
+      <div class="metric">
+        <div class="metric-label">연간 기여이익</div>
+        <div class="metric-value">0.9억 원</div>
+        <div class="metric-detail">
+          검사당 차액 10만 원 × 1,200건 − 유지보수 0.3억
+        </div>
+      </div>
+
+      <div class="metric">
+        <div class="metric-label">단순 투자회수기간</div>
+        <div class="metric-value">약 3.3년</div>
+        <div class="metric-detail">
+          초기 도입비 3억 ÷ 연간 기여이익 0.9억
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="tiny muted" style="margin-top:12px;">
+    주: 가상 사례입니다. 이자, 세금, 감가상각, 할인율,
+    추가 인건비, 가동률 변화 및 기존 진료의 대체 효과는 제외했습니다.
+    실제 수가와 청구 가능 여부를 확인해야 합니다.
+  </p>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>10</span>
+  </div>
+</section>
+
+<!-- 슬라이드 11 -->
+<section class="slide">
+  <div class="eyebrow">90-DAY ACTION PLAN</div>
+  <h2>핵심 품목 하나를 선정해 시장 검증과 고객 제안을 연결합니다</h2>
+  <p class="subtitle">
+    시장 정의부터 현장 검증까지 90일 단위로 추진합니다.
+  </p>
+
+  <div class="grid-3">
+    <div class="card">
+      <div class="card-number">01–30일</div>
+      <h3>시장 정의</h3>
+      <p>
+        핵심 품목·고객군을 정의하고 사용 가능한 통계와
+        내부 자료를 확인합니다.
+      </p>
+      <p style="margin-top:14px;">
+        <strong>산출물:</strong> 시장 정의서, 데이터 목록, 경쟁사 목록
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-number">31–60일</div>
+      <h3>고객·경쟁 조사</h3>
+      <p>
+        목표 기관의 구매 구조와 장비 교체 수요,
+        경쟁 제품 조건을 조사합니다.
+      </p>
+      <p style="margin-top:14px;">
+        <strong>산출물:</strong> 기관별 구매 분석표, 경쟁 제품 비교표
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-number">61–90일</div>
+      <h3>제안 및 검증</h3>
+      <p>
+        고객 유형별 제안서와 비용 모델을 만들고
+        영업 현장에서 검증합니다.
+      </p>
+      <p style="margin-top:14px;">
+        <strong>산출물:</strong> 병원별 제안서, 비용 모델, 영업계획
+      </p>
+    </div>
+  </div>
+
+  <div class="section-label">권장 관리 지표</div>
+
+  <table class="compact">
+    <thead>
+      <tr>
+        <th>영업</th>
+        <th>서비스</th>
+        <th>디지털</th>
+        <th>규제</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>거래 기관 수<br>제안 대비 수주율<br>재구매율</td>
+        <td>설치 완료율<br>장애 대응 시간<br>유지보수 유지율</td>
+        <td>연동 완료율<br>도입 후 실제 사용률<br>교육 이수율</td>
+        <td>제품별 허가 범위<br>평가 확인 상태<br>급여 확인 상태</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>11</span>
+  </div>
+</section>
+
+<!-- 슬라이드 12 -->
+<section class="slide closing">
+  <div class="eyebrow">CONCLUSION &amp; SOURCES</div>
+  <h2>검증된 시장 데이터와 고객별 구매 이해를 실행으로 연결합니다</h2>
+  <p class="subtitle" style="color:#c8d7df;">
+    핵심 품목의 경쟁 범위를 명확히 하고 확인 가능한 수치만
+    의사결정에 활용합니다.
+  </p>
+
+  <div class="grid-3">
+    <div class="card">
+      <h3>01. 시장 정의</h3>
+      <p>자사 핵심 품목의 경쟁 범위와 고객군을 먼저 정합니다.</p>
+    </div>
+
+    <div class="card">
+      <h3>02. 점유율 검증</h3>
+      <p>
+        구매금액·판매 대수·설치 대수를 구분하고
+        확인 범위를 표시합니다.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>03. 고객별 제안</h3>
+      <p>
+        임상 근거, 경제성, 교육, 연동과 유지보수를 결합합니다.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-label" style="color:#aee5dc; margin-top:23px;">
+    주요 확인 자료원
+  </div>
+
+  <div class="grid-2">
+    <div class="small" style="color:#d7e3e9; line-height:1.75;">
+      <a href="https://www.mfds.go.kr">식품의약품안전처</a>
+      — 실적 통계, 허가 및 제도<br>
+      <a href="https://www.khidi.or.kr">한국보건산업진흥원</a>
+      — 산업 분석 및 정책 자료<br>
+      <a href="https://www.hira.or.kr">건강보험심사평가원</a>
+      — 수가 및 급여 기준
+    </div>
+
+    <div class="small" style="color:#d7e3e9; line-height:1.75;">
+      <a href="https://www.neca.re.kr">한국보건의료연구원</a>
+      — 신의료기술평가<br>
+      <a href="https://www.g2b.go.kr">나라장터</a> ·
+      <a href="https://www.customs.go.kr">관세청</a>
+      — 공공조달 및 수출입<br>
+      <a href="https://dart.fss.or.kr">금융감독원 전자공시</a>
+      — 기업 사업보고서
+    </div>
+  </div>
+
+  <p class="tiny" style="color:#b8cbd5; margin-top:20px;">
+    최종 검증 원칙: 자료의 발표 시점, 집계 기간, 품목 분류 및
+    국내·해외 매출 범위를 확인합니다. 본 자료는 실시간 통계와
+    2026년 연간 확정치를 조회하지 않은 분석 초안입니다.
+  </p>
+
+  <div class="footer">
+    <span>2026 한국 의료기기 시장 분석 | 내부 검토용</span>
+    <span>12</span>
+  </div>
+</section>
+
+</body>
+</html>
